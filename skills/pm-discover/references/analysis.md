@@ -47,5 +47,6 @@ Check the `tickets.nfr_checklist` here. Note only the items this feature actuall
 **How.**
 - One line per entry: date, the rule or finding, its source (the PM, or a `file:line` cite), and in a few words why it matters.
 - Before adding, check whether an entry already covers it. Update that entry instead of adding a near-duplicate.
+- Keep entries current: when a rule or finding changes (a decision reversed, a bug fixed), rewrite or delete the old line. Never append history like "Updated…" or "Re-checked…"; the file says what is true now.
 - A PM answer becomes a standing rule only if the PM framed it generally or agrees when you ask. Ask in one line ("Should 'sellers never see raw bank errors' apply to every feature? I'd add it to DECISIONS.md."), never silently.
 - Say in the chat reply which entries you added or changed.
